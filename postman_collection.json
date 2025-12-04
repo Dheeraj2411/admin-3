@@ -1,0 +1,3650 @@
+{
+  "info": {
+    "name": "Admin-3 API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET /api/mock/academy/categories",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/academy/categories",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "academy",
+            "categories"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/academy/course-step-contents",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/academy/course-step-contents",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "academy",
+            "course-step-contents"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/academy/course-step-contents/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/academy/course-step-contents/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "academy",
+            "course-step-contents",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/academy/course-steps",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/academy/course-steps",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "academy",
+            "course-steps"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/academy/courses",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/academy/courses",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "academy",
+            "courses"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/academy/courses/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/academy/courses/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "academy",
+            "courses",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/academy/courses/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/academy/courses/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "academy",
+            "courses",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/academy/courses/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/academy/courses/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "academy",
+            "courses",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/ai-image-generator/items",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ai-image-generator/items",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ai-image-generator",
+            "items"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/ai-image-generator/items",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ai-image-generator/items",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ai-image-generator",
+            "items"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/ai-image-generator/items/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ai-image-generator/items/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ai-image-generator",
+            "items",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/ai-image-generator/items/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ai-image-generator/items/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ai-image-generator",
+            "items",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/ai-image-generator/items/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ai-image-generator/items/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ai-image-generator",
+            "items",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/ai-image-generator/presets",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ai-image-generator/presets",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ai-image-generator",
+            "presets"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/ai-image-generator/presets",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ai-image-generator/presets",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ai-image-generator",
+            "presets"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/ai-image-generator/presets/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ai-image-generator/presets/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ai-image-generator",
+            "presets",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/analytics-dashboard/widgets",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/analytics-dashboard/widgets",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "analytics-dashboard",
+            "widgets"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/app-account-settings",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/app-account-settings",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "app-account-settings"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/app-account-settings/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/app-account-settings/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "app-account-settings",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/app-account-settings/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/app-account-settings/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "app-account-settings",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/app-notification-settings",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/app-notification-settings",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "app-notification-settings"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/app-notification-settings/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/app-notification-settings/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "app-notification-settings",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/app-notification-settings/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/app-notification-settings/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "app-notification-settings",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/app-plan-billing-settings",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/app-plan-billing-settings",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "app-plan-billing-settings"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/app-plan-billing-settings/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/app-plan-billing-settings/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "app-plan-billing-settings",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/app-plan-billing-settings/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/app-plan-billing-settings/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "app-plan-billing-settings",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/app-security-settings",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/app-security-settings",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "app-security-settings"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/app-security-settings/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/app-security-settings/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "app-security-settings",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/app-security-settings/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/app-security-settings/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "app-security-settings",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/app-team-members",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/app-team-members",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "app-team-members"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/app-team-members",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/app-team-members",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "app-team-members"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/app-team-members",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/app-team-members",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "app-team-members"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/app-team-members/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/app-team-members/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "app-team-members",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/app-team-members/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/app-team-members/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "app-team-members",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/auth/user/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/auth/user/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "auth",
+            "user",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/auth/user/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/auth/user/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "auth",
+            "user",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/auth/user-by-email/:email",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/auth/user-by-email/:email",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "auth",
+            "user-by-email",
+            ":email"
+          ],
+          "variable": [
+            {
+              "key": "email",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/calendar/events",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/calendar/events",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "calendar",
+            "events"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/calendar/events",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/calendar/events",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "calendar",
+            "events"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/calendar/events/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/calendar/events/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "calendar",
+            "events",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/calendar/events/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/calendar/events/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "calendar",
+            "events",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/calendar/labels",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/calendar/labels",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "calendar",
+            "labels"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/calendar/labels",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/calendar/labels",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "calendar",
+            "labels"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/calendar/labels/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/calendar/labels/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "calendar",
+            "labels",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/calendar/labels/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/calendar/labels/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "calendar",
+            "labels",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/contacts/items",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/contacts/items",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "contacts",
+            "items"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/contacts/items",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/contacts/items",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "contacts",
+            "items"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/contacts/items/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/contacts/items/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "contacts",
+            "items",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/contacts/items/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/contacts/items/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "contacts",
+            "items",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/contacts/items/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/contacts/items/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "contacts",
+            "items",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/contacts/tags",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/contacts/tags",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "contacts",
+            "tags"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/contacts/tags",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/contacts/tags",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "contacts",
+            "tags"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/contacts/tags/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/contacts/tags/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "contacts",
+            "tags",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/contacts/tags/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/contacts/tags/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "contacts",
+            "tags",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/contacts/tags/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/contacts/tags/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "contacts",
+            "tags",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/countries",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/countries",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "countries"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/crypto-dashboard/widgets",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/crypto-dashboard/widgets",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "crypto-dashboard",
+            "widgets"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/ecommerce/orders",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ecommerce/orders",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ecommerce",
+            "orders"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/ecommerce/orders",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ecommerce/orders",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ecommerce",
+            "orders"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/ecommerce/orders/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ecommerce/orders/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ecommerce",
+            "orders",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/ecommerce/orders/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ecommerce/orders/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ecommerce",
+            "orders",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/ecommerce/orders/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ecommerce/orders/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ecommerce",
+            "orders",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/ecommerce/products",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ecommerce/products",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ecommerce",
+            "products"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/ecommerce/products",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ecommerce/products",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ecommerce",
+            "products"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/ecommerce/products/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ecommerce/products/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ecommerce",
+            "products",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/ecommerce/products/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ecommerce/products/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ecommerce",
+            "products",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/ecommerce/products/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ecommerce/products/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ecommerce",
+            "products",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/file-manager/items",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/file-manager/items",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "file-manager",
+            "items"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/file-manager/items/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/file-manager/items/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "file-manager",
+            "items",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/file-manager/items/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/file-manager/items/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "file-manager",
+            "items",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/file-manager/items/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/file-manager/items/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "file-manager",
+            "items",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/finance-dashboard/widgets",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/finance-dashboard/widgets",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "finance-dashboard",
+            "widgets"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/help-center/faqs",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/help-center/faqs",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "help-center",
+            "faqs"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/help-center/faqs-categories",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/help-center/faqs-categories",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "help-center",
+            "faqs-categories"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/help-center/guide-categories",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/help-center/guide-categories",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "help-center",
+            "guide-categories"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/help-center/guides",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/help-center/guides",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "help-center",
+            "guides"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/help-center/guides/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/help-center/guides/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "help-center",
+            "guides",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/mailbox/filters",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/mailbox/filters",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "mailbox",
+            "filters"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/mailbox/folders",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/mailbox/folders",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "mailbox",
+            "folders"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/mailbox/labels",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/mailbox/labels",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "mailbox",
+            "labels"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/mailbox/labels",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/mailbox/labels",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "mailbox",
+            "labels"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/mailbox/labels/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/mailbox/labels/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "mailbox",
+            "labels",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/mailbox/labels/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/mailbox/labels/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "mailbox",
+            "labels",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/mailbox/mails",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/mailbox/mails",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "mailbox",
+            "mails"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/mailbox/mails",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/mailbox/mails",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "mailbox",
+            "mails"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/mailbox/mails",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/mailbox/mails",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "mailbox",
+            "mails"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/mailbox/mails/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/mailbox/mails/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "mailbox",
+            "mails",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/messenger/chat-list",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/messenger/chat-list",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "messenger",
+            "chat-list"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/messenger/chat-list",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/messenger/chat-list",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "messenger",
+            "chat-list"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/messenger/contacts",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/messenger/contacts",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "messenger",
+            "contacts"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/messenger/contacts/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/messenger/contacts/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "messenger",
+            "contacts",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/messenger/contacts/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/messenger/contacts/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "messenger",
+            "contacts",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/messenger/contacts/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/messenger/contacts/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "messenger",
+            "contacts",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/messenger/messages",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/messenger/messages",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "messenger",
+            "messages"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/messenger/messages",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/messenger/messages",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "messenger",
+            "messages"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/messenger/profiles",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/messenger/profiles",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "messenger",
+            "profiles"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/messenger/profiles/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/messenger/profiles/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "messenger",
+            "profiles",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/messenger/profiles/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/messenger/profiles/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "messenger",
+            "profiles",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/notes/items",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/notes/items",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "notes",
+            "items"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/notes/items",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/notes/items",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "notes",
+            "items"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/notes/items/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/notes/items/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "notes",
+            "items",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/notes/items/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/notes/items/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "notes",
+            "items",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/notes/items/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/notes/items/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "notes",
+            "items",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/notes/labels",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/notes/labels",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "notes",
+            "labels"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/notes/labels",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/notes/labels",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "notes",
+            "labels"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/notes/labels/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/notes/labels/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "notes",
+            "labels",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/notes/labels/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/notes/labels/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "notes",
+            "labels",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/notes/labels/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/notes/labels/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "notes",
+            "labels",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/notifications",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/notifications",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "notifications"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/notifications",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/notifications",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "notifications"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/notifications",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/notifications",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "notifications"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/notifications/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/notifications/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "notifications",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/notifications/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/notifications/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "notifications",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/profile/about",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/profile/about",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "profile",
+            "about"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/profile/activities",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/profile/activities",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "profile",
+            "activities"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/profile/albums",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/profile/albums",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "profile",
+            "albums"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/profile/media-items",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/profile/media-items",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "profile",
+            "media-items"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/profile/posts",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/profile/posts",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "profile",
+            "posts"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/project-dashboard/projects",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/project-dashboard/projects",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "project-dashboard",
+            "projects"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/project-dashboard/widgets",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/project-dashboard/widgets",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "project-dashboard",
+            "widgets"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/scrumboard/boards",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/boards",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "boards"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/scrumboard/boards",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/boards",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "boards"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/scrumboard/boards/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/boards/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "boards",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/scrumboard/boards/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/boards/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "boards",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/scrumboard/boards/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/boards/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "boards",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/scrumboard/cards",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/cards",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "cards"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/scrumboard/cards",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/cards",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "cards"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/scrumboard/cards/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/cards/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "cards",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/scrumboard/cards/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/cards/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "cards",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/scrumboard/cards/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/cards/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "cards",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/scrumboard/labels",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/labels",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "labels"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/scrumboard/labels",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/labels",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "labels"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/scrumboard/labels/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/labels/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "labels",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/scrumboard/labels/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/labels/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "labels",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/scrumboard/labels/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/labels/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "labels",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/scrumboard/lists",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/lists",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "lists"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/scrumboard/lists",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/lists",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "lists"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/scrumboard/lists/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/lists/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "lists",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/scrumboard/lists/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/lists/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "lists",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/scrumboard/lists/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/lists/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "lists",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/scrumboard/members",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/members",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "members"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/scrumboard/members",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/members",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "members"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/scrumboard/members/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/members/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "members",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/scrumboard/members/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/members/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "members",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/scrumboard/members/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/scrumboard/members/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "scrumboard",
+            "members",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/tasks/items",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/tasks/items",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "tasks",
+            "items"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/tasks/items",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/tasks/items",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "tasks",
+            "items"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/tasks/items",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/tasks/items",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "tasks",
+            "items"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/tasks/items/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/tasks/items/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "tasks",
+            "items",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/tasks/items/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/tasks/items/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "tasks",
+            "items",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "DELETE /api/mock/tasks/items/:id",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/tasks/items/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "tasks",
+            "items",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/tasks/tags",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/tasks/tags",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "tasks",
+            "tags"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/tasks/tags",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/tasks/tags",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "tasks",
+            "tags"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/ui-icons/feather",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ui-icons/feather",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ui-icons",
+            "feather"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/ui-icons/heroicons",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ui-icons/heroicons",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ui-icons",
+            "heroicons"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/ui-icons/material",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/ui-icons/material",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "ui-icons",
+            "material"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/users",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/users",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "users"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "POST /api/mock/users",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/users",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "users"
+          ],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "GET /api/mock/users/:id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/users/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "users",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "PUT /api/mock/users/:id",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/mock/users/:id",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "mock",
+            "users",
+            ":id"
+          ],
+          "variable": [
+            {
+              "key": "id",
+              "value": ""
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://168.119.228.109",
+      "type": "string"
+    }
+  ]
+}
