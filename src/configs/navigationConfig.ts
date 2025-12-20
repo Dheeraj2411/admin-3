@@ -52,6 +52,22 @@ const navigationConfig: FuseNavItemType[] = [
     ],
   },
   {
+      {
+    id: 'system',
+    title: 'System',
+    type: 'group',
+    icon: 'heroicons-outline:cog',
+    children: [
+      {
+        id: 'system.services-status',
+        title: 'Services Status',
+        type: 'item',
+        icon: 'heroicons-outline:server-stack',
+        url: '/services-status',
+      },
+    ],
+  },
+  {
     id: 'apps',
     title: 'Applications',
     // subtitle: 'Detailed modules',
@@ -788,3 +804,4 @@ const navigationConfig: FuseNavItemType[] = [
 ]
 
 export default navigationConfig
+
