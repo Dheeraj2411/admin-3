@@ -52,7 +52,6 @@ const navigationConfig: FuseNavItemType[] = [
     ],
   },
   {
-      {
     id: 'system',
     title: 'System',
     type: 'group',
